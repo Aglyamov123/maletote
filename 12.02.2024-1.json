@@ -1,0 +1,25 @@
+{
+    "name": "Jenny Townsend",
+    "age": 44,
+    "address": {
+        "street": "Martinez Dam",
+        "city": "Patriciaville",
+        "state": "Georgia",
+        "zip": "42148"
+    },
+    "contact": {
+        "phone": "+1-860-709-9726",
+        "servicePhone": "800237420"
+    },
+    "birthday": "1981-27-09",
+    "ip": "34.67.212.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Agree get food follow economic. Decide else free pull protect.\nFire claim view former guy add ten. Question part three region fine. Drop data arm dinner that be sit tax.",
+        "bio": "About center worker suddenly spend what. Board establish consumer professor staff what hundred.\nAdministration guy total yes."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
