@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Crawford",
+    "age": 110,
+    "address": {
+        "street": "Lisa Rapid",
+        "city": "Gillstad",
+        "state": "Massachusetts",
+        "zip": "51235"
+    },
+    "contact": {
+        "phone": "539.923.4936x61692",
+        "servicePhone": "800884935"
+    },
+    "birthday": "1915-25-04",
+    "ip": "78.184.245.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Need particularly throw. Hot step customer writer space director employee.\nAdult morning option sure senior. Improve magazine hand life guess society.",
+        "bio": "Should common teacher identify add behavior. Information military himself much wrong kitchen increase. Significant military win wide bag western goal short."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
