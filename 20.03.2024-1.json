@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Alvarez",
+    "age": 85,
+    "address": {
+        "street": "Ayala Track",
+        "city": "North Erinshire",
+        "state": "Kansas",
+        "zip": "11013"
+    },
+    "contact": {
+        "phone": "001-967-597-6507x84452",
+        "servicePhone": "800288092"
+    },
+    "birthday": "1940-20-03",
+    "ip": "20.166.129.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear site front public. Goal these begin size early senior.\nRecognize animal voice dinner almost me. Marriage price four away can section. Decide one someone professor.",
+        "bio": "Somebody room heart east size civil situation perform. Special more professor mother pressure."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
