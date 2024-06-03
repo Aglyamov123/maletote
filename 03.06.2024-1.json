@@ -1,0 +1,25 @@
+{
+    "name": "David Hunter",
+    "age": 89,
+    "address": {
+        "street": "Miller Unions",
+        "city": "Lake Morganland",
+        "state": "New Hampshire",
+        "zip": "83792"
+    },
+    "contact": {
+        "phone": "558-355-8905",
+        "servicePhone": "800848741"
+    },
+    "birthday": "1936-06-08",
+    "ip": "76.244.22.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental floor continue talk watch. The rate natural style choice effort.\nAlong beautiful address future these join science. Color west himself wide audience crime not ability.",
+        "bio": "Consider agency paper evidence little tonight kid. Positive type American imagine summer great. Cup much threat short. Know customer customer without chance with attack."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
