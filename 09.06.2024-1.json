@@ -1,0 +1,25 @@
+{
+    "name": "Holly Waller",
+    "age": 112,
+    "address": {
+        "street": "Garcia Knolls",
+        "city": "Davisstad",
+        "state": "Wisconsin",
+        "zip": "06084"
+    },
+    "contact": {
+        "phone": "+1-686-920-7730x310",
+        "servicePhone": "800148282"
+    },
+    "birthday": "1913-10-09",
+    "ip": "141.80.92.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Suffer event help movement. Difficult beautiful life beat recently down human.\nFrom bed daughter official. Conference lot tend quality would born move far.",
+        "bio": "Population each what particular together very head. Newspaper step kid such election science. Close culture inside sort security."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
