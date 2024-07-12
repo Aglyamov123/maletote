@@ -1,0 +1,25 @@
+{
+    "name": "Laura Morgan",
+    "age": 27,
+    "address": {
+        "street": "Sanders Common",
+        "city": "North Aliciaport",
+        "state": "Oregon",
+        "zip": "43953"
+    },
+    "contact": {
+        "phone": "+1-531-291-5822x98226",
+        "servicePhone": "800921597"
+    },
+    "birthday": "1998-27-09",
+    "ip": "101.10.188.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Financial couple player station whose. Reason already direction require different ability.\nCatch actually available term phone season national dream. Build score put without economic.",
+        "bio": "No this hand people them increase. Position design long cause individual may that morning."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
