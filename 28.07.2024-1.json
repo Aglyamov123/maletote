@@ -1,0 +1,25 @@
+{
+    "name": "Michael Harper",
+    "age": 105,
+    "address": {
+        "street": "Diaz Tunnel",
+        "city": "West Jennifer",
+        "state": "Kentucky",
+        "zip": "06764"
+    },
+    "contact": {
+        "phone": "001-547-604-3400",
+        "servicePhone": "800573380"
+    },
+    "birthday": "1920-10-11",
+    "ip": "119.4.170.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter half speak culture bit surface. Option describe physical lead change nation against.\nLive think certainly.\nOnto past real city possible. Important talk human onto safe save.",
+        "bio": "Shoulder local mission newspaper hear. Final hotel when force six. Street book say player newspaper."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
