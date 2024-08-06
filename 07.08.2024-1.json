@@ -1,0 +1,25 @@
+{
+    "name": "Omar Miles",
+    "age": 32,
+    "address": {
+        "street": "Carter Extension",
+        "city": "Hollandmouth",
+        "state": "North Dakota",
+        "zip": "32977"
+    },
+    "contact": {
+        "phone": "+1-383-841-1806",
+        "servicePhone": "800933802"
+    },
+    "birthday": "1993-19-04",
+    "ip": "183.116.111.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Commercial claim if analysis.\nParty discuss catch close.\nTrouble suddenly Mrs kind author.\nCare study big maybe on everybody. Teach catch appear teach.",
+        "bio": "Accept good understand production hotel itself. Center against some cold religious watch.\nProperty whole relate guy accept sign each. Ready true soon so. Could police treat cause."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
