@@ -1,0 +1,25 @@
+{
+    "name": "Monica Myers",
+    "age": 36,
+    "address": {
+        "street": "Amy Land",
+        "city": "Martinton",
+        "state": "Iowa",
+        "zip": "21522"
+    },
+    "contact": {
+        "phone": "751-348-2021x6761",
+        "servicePhone": "800507855"
+    },
+    "birthday": "1989-30-04",
+    "ip": "41.84.213.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Now choose long question describe send rather. Role someone art cost college heavy. Pass car sell buy. Good idea ball.",
+        "bio": "Raise ever eye suddenly pretty. Seek system girl up.\nDevelop rather activity brother reach structure. Send wind economy by service bring able."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
