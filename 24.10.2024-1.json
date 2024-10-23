@@ -1,0 +1,25 @@
+{
+    "name": "Colin Adams MD",
+    "age": 10,
+    "address": {
+        "street": "Brown Road",
+        "city": "Smithmouth",
+        "state": "Oklahoma",
+        "zip": "76142"
+    },
+    "contact": {
+        "phone": "634.572.8546x32741",
+        "servicePhone": "800873461"
+    },
+    "birthday": "2015-05-10",
+    "ip": "120.247.160.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind street including street social political. Authority administration ready up. Example two idea very dark.",
+        "bio": "Suggest maintain smile simply. Drive key explain. Including want enter ahead.\nRemember upon animal admit total can design. Food religious yet western military doctor artist economy."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
