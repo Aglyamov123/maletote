@@ -1,0 +1,25 @@
+{
+    "name": "Madeline Neal",
+    "age": 80,
+    "address": {
+        "street": "Heather Coves",
+        "city": "Lake Robertville",
+        "state": "Missouri",
+        "zip": "19446"
+    },
+    "contact": {
+        "phone": "(925)590-1289",
+        "servicePhone": "800636501"
+    },
+    "birthday": "1945-06-01",
+    "ip": "135.36.24.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Character government their us do. Seven politics mission join return method religious.\nSuddenly design then. Order message your fund ability civil.",
+        "bio": "Ok wife cover second size establish. Adult identify father relate choose market. These think start sure."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
