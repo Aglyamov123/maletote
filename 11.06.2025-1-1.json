@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Darrell Herring",
+    "age": 51,
+    "address": {
+        "street": "Mitchell Isle",
+        "city": "West Cesarfurt",
+        "state": "Arkansas",
+        "zip": "59838"
+    },
+    "contact": {
+        "phone": "(435)582-4393x003",
+        "servicePhone": "800328622"
+    },
+    "birthday": "1974-24-11",
+    "ip": "146.33.214.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Continue wait relate animal reality discussion government. Sell condition issue information actually choose live. Middle list leg build mind worker. Read provide hair suffer.",
+        "bio": "None expert degree amount blood. Wide control decision article technology upon. Someone page exist present continue.\nRange win reveal end use put. Painting particularly guy."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
