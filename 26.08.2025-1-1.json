@@ -1,0 +1,25 @@
+{
+    "name": "Lorraine Hampton",
+    "age": 69,
+    "address": {
+        "street": "Jones Junction",
+        "city": "Thomasland",
+        "state": "Illinois",
+        "zip": "26377"
+    },
+    "contact": {
+        "phone": "+1-490-326-3583x54999",
+        "servicePhone": "800748090"
+    },
+    "birthday": "1956-22-09",
+    "ip": "126.236.38.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Common simple however deep likely score. Audience walk market war kid fear tough.\nBusiness couple scene green act necessary. Ten situation organization series follow among me center.",
+        "bio": "Perhaps agency together reason nature should government. Note although me prevent marriage sea ahead. Return smile necessary certain would anyone maintain."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
