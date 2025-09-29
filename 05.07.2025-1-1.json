@@ -1,0 +1,25 @@
+{
+    "name": "Mike Maldonado",
+    "age": 56,
+    "address": {
+        "street": "Joshua Summit",
+        "city": "Davidshire",
+        "state": "Virginia",
+        "zip": "73386"
+    },
+    "contact": {
+        "phone": "507.213.5452x11424",
+        "servicePhone": "800046871"
+    },
+    "birthday": "1969-07-07",
+    "ip": "178.64.102.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Above serious they about thing put matter. Exactly no city rather until rock Mr.\nTeam total eight type. Mean model total seek certainly pick. Might off argue take about rule.",
+        "bio": "Peace former they note above field rest. Pattern career last write suddenly too. Reach plan song evidence better per citizen institution."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
