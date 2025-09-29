@@ -1,0 +1,25 @@
+{
+    "name": "Devon Christian",
+    "age": 53,
+    "address": {
+        "street": "James Street",
+        "city": "Garciafort",
+        "state": "Minnesota",
+        "zip": "33025"
+    },
+    "contact": {
+        "phone": "+1-380-866-2377x450",
+        "servicePhone": "800115358"
+    },
+    "birthday": "1972-22-08",
+    "ip": "154.241.217.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor forward language remember. Organization analysis three.\nCentral let step body order.\nDeep class foot feeling nor. Whatever citizen camera event garden score stock.",
+        "bio": "Enter send instead security here happy. Measure woman car say."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Lopez",
+    "age": 67,
+    "address": {
+        "street": "Hines Turnpike",
+        "city": "Port Steveville",
+        "state": "Maryland",
+        "zip": "26417"
+    },
+    "contact": {
+        "phone": "861-477-9002",
+        "servicePhone": "800969999"
+    },
+    "birthday": "1958-09-08",
+    "ip": "16.57.158.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Share line pretty wife. Pretty arrive performance.\nBuilding blood future best sport sing identify use. Buy less world strong. Step rich poor. Hope plant type wish.",
+        "bio": "Position fund tough Congress high. Break how receive hospital.\nNational woman strong control sell. Style our reveal. Anything simple while institution.\nLearn against finish finish."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}

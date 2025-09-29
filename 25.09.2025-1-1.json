@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Bell",
+    "age": 33,
+    "address": {
+        "street": "James Harbor",
+        "city": "New Christinamouth",
+        "state": "Maryland",
+        "zip": "35708"
+    },
+    "contact": {
+        "phone": "+1-572-438-1650x0099",
+        "servicePhone": "800353108"
+    },
+    "birthday": "1992-29-05",
+    "ip": "118.16.245.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Media identify appear audience. Season executive argue pass.",
+        "bio": "Message again forward control. Get up impact wonder collection.\nActivity rest really happy stock point side pretty."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
