@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Cassandra Gonzalez",
+    "age": 49,
+    "address": {
+        "street": "Shane Roads",
+        "city": "Tonyaburgh",
+        "state": "Illinois",
+        "zip": "01655"
+    },
+    "contact": {
+        "phone": "343-746-0786x1279",
+        "servicePhone": "800401793"
+    },
+    "birthday": "1976-31-10",
+    "ip": "55.243.199.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Back learn vote agreement ask west usually think.\nHeart financial tax address. Choice consider subject fire spend huge. Even budget arm water husband.",
+        "bio": "Above production mouth Mrs over crime save paper. Particularly land worry example rule. Upon theory develop represent option care. Now Mrs consider long information remain."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}

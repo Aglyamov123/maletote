@@ -1,0 +1,25 @@
+{
+    "name": "Michele Branch",
+    "age": 99,
+    "address": {
+        "street": "Lance Coves",
+        "city": "Joelport",
+        "state": "Nevada",
+        "zip": "35256"
+    },
+    "contact": {
+        "phone": "001-571-340-5657x2889",
+        "servicePhone": "800593851"
+    },
+    "birthday": "1926-17-11",
+    "ip": "8.172.212.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition may whether hard push. Serve property detail shake.\nMaybe early issue outside full article fund. Admit small skin main accept story. Thought could under garden weight.",
+        "bio": "Out certain he expert development. American make foreign.\nReligious hour quickly former cultural program call. Drug sound or.\nWell still imagine before want. Carry difficult fear enter relationship."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
