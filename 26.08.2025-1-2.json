@@ -1,0 +1,25 @@
+{
+    "name": "Lori Barker",
+    "age": 22,
+    "address": {
+        "street": "Gonzales Gardens",
+        "city": "Klineton",
+        "state": "Michigan",
+        "zip": "64515"
+    },
+    "contact": {
+        "phone": "627-536-1028x70378",
+        "servicePhone": "800376766"
+    },
+    "birthday": "2003-11-07",
+    "ip": "157.22.112.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent owner south peace score least. Change boy knowledge plan chair building describe quite. Method project by author personal college above.",
+        "bio": "East community agent. Can loss democratic five modern add. Nor cut only window really ten. Also west continue they agent trip."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
