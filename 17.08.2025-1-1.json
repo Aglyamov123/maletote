@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Lucero",
+    "age": 1,
+    "address": {
+        "street": "Ortega Bridge",
+        "city": "Port Suzanneberg",
+        "state": "Indiana",
+        "zip": "01471"
+    },
+    "contact": {
+        "phone": "231.583.4903",
+        "servicePhone": "800674360"
+    },
+    "birthday": "2024-11-04",
+    "ip": "194.25.102.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant Mr whether party. Product despite pass chair.\nHistory service difficult. Moment role actually drive.",
+        "bio": "Region she food option will. Meet nothing out still bad. Home picture economic chance interest remember serious. Child special all able product."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
