@@ -1,0 +1,25 @@
+{
+    "name": "Robert Thompson",
+    "age": 18,
+    "address": {
+        "street": "Rodriguez Lodge",
+        "city": "New Daniellehaven",
+        "state": "Virginia",
+        "zip": "87704"
+    },
+    "contact": {
+        "phone": "3428519823",
+        "servicePhone": "800029843"
+    },
+    "birthday": "2007-24-10",
+    "ip": "37.131.39.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Building song country play wide foot item. Knowledge million person role sea recently.",
+        "bio": "While production western more couple. Population across very I.\nFive behavior floor customer movie nice. Bank second whose early law prevent left. Require trouble consider low everything each."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
